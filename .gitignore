@@ -1,0 +1,14 @@
+# Public source tree only. Review new file types before adding exceptions.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/SECURITY.md
+!/LICENSE
+!/global.json
+!/SecretGate.csproj
+!/src/
+!/src/*.cs
+!/.github/
+!/.github/workflows/
+!/.github/workflows/windows.yml
